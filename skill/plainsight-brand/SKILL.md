@@ -500,7 +500,7 @@ Senior practitioners who respect the reader's time. Knowledge first, in clear hu
 
 ## Before you ship
 
-- [ ] Use a cream #fcf8f3 or blue #000075 ground except in apps, which follow the apps section.
+- [ ] Background is cream #fcf8f3 or blue #000075, never orange. Apps are the one exception and follow the apps section.
 - [ ] Apps use a white ground, blue as the primary UI colour, at most one orange touch per view and triangles on welcome screens only.
 - [ ] Triangles placed from asset files, wireframe, rounded, in asymmetric corner pairs, 60% visible: on the cover or title slide, on chapter openers and on the closing page.
 - [ ] Orange used only as accent, once per slide or section.
