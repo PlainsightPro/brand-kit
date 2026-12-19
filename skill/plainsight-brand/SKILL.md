@@ -10,7 +10,7 @@ description: "Plainsight visual design system and brand guidelines. Use this ski
 
 # Plainsight Brand Visual Skill
 
-Generated from `brand.json` v1.5.0 (updated 2026-11-16). Source of truth: https://github.com/PlainsightPro/brand-kit. When any other document disagrees with the manifest, the manifest wins.
+Generated from `brand.json` v1.6.0 (updated 2026-12-19). Source of truth: https://github.com/PlainsightPro/brand-kit. When any other document disagrees with the manifest, the manifest wins.
 
 ## The one rule that matters most
 
@@ -38,6 +38,7 @@ serves it as a resource.
 | Claude Slides or HTML deck | the slide canvas under Layout | Layout, Never look like AI and Make it look curated below |
 | Proposal, offer or document | page or web page | Make it look curated below, per format |
 | Website | responsive | the CSS tokens and Tailwind config in `assets/templates/` |
+| Web app or work tool | responsive | [Apps](#apps) |
 | Power BI report | n/a | the Power BI theme in `assets/templates/` and the Charts rules |
 
 Client work (proposals, offers, decks, documents, reports, dashboards,
@@ -61,12 +62,26 @@ AI-generated. Read **Never look like AI** before you draw a single box.
 | light gray | `#e8e8e8` | Subtle card borders. Decorative only. |
 
 - Blue and cream alternate as backgrounds; white is for cards.
+- Apps are the documented exception. Follow the apps section for backgrounds, text, borders and accents.
 - Orange is always an accent, never a background fill for a section or slide.
 - One accent per slide or section: one numeral, one call to action, or one highlighted bar or row in orange.
 - Text on blue = white or light navy. Text on cream = blue or dark text.
 - Text on an orange fill is blue (4.70:1). White on orange (3.55:1) only at large sizes, from 18.66 px bold or 24 px regular.
 - Light gray borders are decorative only (1.16:1). A border that carries meaning, like a table header line, an input border or a chart baseline, is blue.
 - All pairings must meet WCAG AA contrast.
+
+## Apps
+
+- **Applies to.** Web apps and work tools, including internal tools, client apps, portals, dashboards inside an app and admin screens. Decks, documents, offers, marketing pages, LinkedIn and the website keep their cream and blue grounds.
+- **Reason.** Apps are work tools. Density, scanning and legibility come before brand expression.
+- **Ground.** Use white #ffffff for the app canvas and neutral near-white #fafafa for quiet panels, the sidebar and table headers. Cream is optional in apps and never used as the canvas.
+- **Text.** Use near-black #0a0a0a for text. Neutral grays are allowed for secondary text and hairlines. Every pairing must meet WCAG AA. Input borders need at least 3:1 contrast.
+- **Blue.** Blue #000075 is the primary UI colour. Use it for primary buttons, focus rings, selection and active navigation.
+- **Orange.** Use at most one orange #d5693a element per view, for the one item that needs attention or the one highlighted data point in a chart. Never use orange as a fill for a button bar, header or section, as body-size text on white (see known_issues, accent-contrast-on-cream), or as decoration.
+- **Typography.** Use Inter only, with Segoe UI, Calibri, Arial and sans-serif as fallbacks. Apps may use weights 400, 500 and 600, sentence case for titles and buttons, and a compact 13 px base. Uppercase bold headings from decks and documents are optional in apps. No italics.
+- **Triangles.** Every app uses the asymmetric top-right pair from the blue triangle asset files at 10 to 15% opacity, with 60% of each triangle visible. Use the pair only on sign-in, first-use empty states, onboarding, error pages and about screens. Never place it on screens that carry data, including lists, tables, dashboards, forms, detail pages and dialogs. All triangles.hard_rules apply.
+- **Unchanged.** Use the blue logo on light. The charts palette, iconography, voice and never_look_like_ai rules still apply.
+- **Detail.** The app UI skill at https://github.com/PlainsightPro/Plainsight-app-uiux has the full app standard for layout, components, states and the review checklist. If the two disagree, this manifest wins and the skill must be updated.
 
 ## Typography
 
@@ -91,7 +106,7 @@ Titillium Web was dropped as the heading face on 2026-11-16 (Bo): too exotic for
 
 ## Layout
 
-Applies to: Decks, proposals, offers, documents, reports, dashboards and pages generated for a client or prospect. The website component library and the LinkedIn carousel templates keep their own documented layouts (templates.html).
+Applies to: Decks, proposals, offers, documents, reports, dashboards and pages generated for a client or prospect. A dashboard inside an app follows the apps section. The website component library and the LinkedIn carousel templates keep their own documented layouts (templates.html).
 
 **Slide canvas.** 1280x720 px with 64 px margins. Scale the canvas, never re-flow it.
 
@@ -248,7 +263,7 @@ Accent, for the one point the title is about: `#d5693a`.
 
 Nothing we send should look AI-generated. What gives AI output away is a default used without a reason: the same shape repeated to fill space, decoration that carries no information, numbers without context. Formats are allowed when they help the client understand something; what changes is how we draw them.
 
-Applies to: Everything generated for a client or prospect: proposals, offers, decks, documents, reports, dashboards, spreadsheets, artifacts and one-off pages. The website component library and the LinkedIn carousel templates are designed systems with their own documented shapes (templates.html) and keep them.
+Applies to: Everything generated for a client or prospect: proposals, offers, decks, documents, reports, dashboards, spreadsheets, artifacts and one-off pages. A dashboard inside an app follows the apps section. The website component library and the LinkedIn carousel templates are designed systems with their own documented shapes (templates.html) and keep them.
 
 **Before you use any element, check both:**
 
@@ -285,7 +300,7 @@ Applies to: Everything generated for a client or prospect: proposals, offers, de
 
 ## Make it look curated
 
-Everything made for Plainsight or its clients: decks, documents, web pages, dashboards, spreadsheets and visual designs. The aim is work that looks curated by a design agency for this one client: editing first, then a few custom moments, then precise finishing. Decoration does not get it there.
+Everything made for Plainsight or its clients: decks, documents, web pages, dashboards, spreadsheets and visual designs. A dashboard inside an app follows the apps section. The aim is work that looks curated by a design agency for this one client: editing first, then a few custom moments, then precise finishing. Decoration does not get it there.
 
 1. Summary first. The first screen, slide or paragraph holds the whole story: the decision in one sentence, the advice in numbers, the key figure with its comparison, and the ask.
 2. Argument, then appendix. The main body keeps only what builds the argument: five or six chapters at most, each with an action title. Detail tables, full comparisons, assumptions and sources go to an appendix marked A, B, C, and each chapter points to the appendix that backs it.
@@ -485,7 +500,8 @@ Senior practitioners who respect the reader's time. Knowledge first, in clear hu
 
 ## Before you ship
 
-- [ ] Background is cream #fcf8f3 or blue #000075, never orange.
+- [ ] Use a cream #fcf8f3 or blue #000075 ground except in apps, which follow the apps section.
+- [ ] Apps use a white ground, blue as the primary UI colour, at most one orange touch per view and triangles on welcome screens only.
 - [ ] Triangles placed from asset files, wireframe, rounded, in asymmetric corner pairs, 60% visible: on the cover or title slide, on chapter openers and on the closing page.
 - [ ] Orange used only as accent, once per slide or section.
 - [ ] Inter only, max 2 weights: headings bold, uppercase for section headings and labels, sentence case for action titles; body regular. Segoe UI or Calibri where Inter is not installed.

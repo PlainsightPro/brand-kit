@@ -38,6 +38,7 @@ serves it as a resource.
 | Claude Slides or HTML deck | the slide canvas under Layout | Layout, Never look like AI and Make it look curated below |
 | Proposal, offer or document | page or web page | Make it look curated below, per format |
 | Website | responsive | the CSS tokens and Tailwind config in `assets/templates/` |
+| Web app or work tool | responsive | [Apps](#apps) |
 | Power BI report | n/a | the Power BI theme in `assets/templates/` and the Charts rules |
 
 Client work (proposals, offers, decks, documents, reports, dashboards,
@@ -49,6 +50,10 @@ AI-generated. Read **Never look like AI** before you draw a single box.
 {{COLOR_TABLE}}
 
 {{COLOR_RULES}}
+
+## Apps
+
+{{APPS}}
 
 ## Typography
 

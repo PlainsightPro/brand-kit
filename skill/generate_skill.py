@@ -80,7 +80,7 @@ def load_manifest() -> dict[str, Any]:
         raise GeneratorError(f"{MANIFEST} is missing") from exc
     except json.JSONDecodeError as exc:
         raise GeneratorError(f"{MANIFEST} is not valid JSON: {exc}") from exc
-    required = ("meta", "colors", "typography", "logos", "triangles", "voice", "agent_checklist")
+    required = ("meta", "colors", "apps", "typography", "logos", "triangles", "voice", "agent_checklist")
     if missing := [key for key in required if key not in manifest]:
         raise GeneratorError(f"brand.json is missing required keys: {', '.join(missing)}")
     return manifest
@@ -139,6 +139,13 @@ def render_color_table(manifest: dict[str, Any]) -> str:
 
 def render_color_rules(manifest: dict[str, Any]) -> str:
     return _bullets(manifest.get("colors", {}).get("rules"))
+
+
+def render_apps(manifest: dict[str, Any]) -> str:
+    return "\n".join(
+        f"- **{key.replace('_', ' ').capitalize()}.** {value}"
+        for key, value in manifest["apps"].items()
+    )
 
 
 def render_typography(manifest: dict[str, Any]) -> str:
@@ -494,6 +501,7 @@ RENDERERS = {
     "META": render_meta,
     "COLOR_TABLE": render_color_table,
     "COLOR_RULES": render_color_rules,
+    "APPS": render_apps,
     "TYPOGRAPHY": render_typography,
     "TRIANGLE_RULE": render_triangle_rule,
     "TRIANGLE_PLACEMENT": render_triangle_placement,

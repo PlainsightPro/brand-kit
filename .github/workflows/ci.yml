@@ -57,6 +57,10 @@ jobs:
           required = {
               "meta": ("version", "updated", "source_of_truth"),
               "colors": ("blue", "orange", "cream", "white", "rules"),
+              "apps": (
+                  "applies_to", "reason", "ground", "text", "blue", "orange",
+                  "typography", "triangles", "unchanged", "detail",
+              ),
               "typography": ("headings", "body"),
               "logos": ("blue", "white", "placement"),
               "triangles": ("rule", "assets", "hard_rules", "native_size_px", "placement"),
