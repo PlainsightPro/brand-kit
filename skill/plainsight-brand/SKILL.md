@@ -10,7 +10,7 @@ description: "Plainsight visual design system and brand guidelines. Use this ski
 
 # Plainsight Brand Visual Skill
 
-Generated from `brand.json` v1.6.0 (updated 2026-12-19). Source of truth: https://github.com/PlainsightPro/brand-kit. When any other document disagrees with the manifest, the manifest wins.
+Generated from `brand.json` v1.7.0 (updated 2026-12-22). Source of truth: https://github.com/PlainsightPro/brand-kit. When any other document disagrees with the manifest, the manifest wins.
 
 ## The one rule that matters most
 
@@ -62,7 +62,7 @@ AI-generated. Read **Never look like AI** before you draw a single box.
 | light gray | `#e8e8e8` | Subtle card borders. Decorative only. |
 
 - Blue and cream alternate as backgrounds; white is for cards.
-- Apps are the documented exception. Follow the apps section for backgrounds, text, borders and accents.
+- Apps follow the apps section for backgrounds, text, borders and accents: a cream canvas, white surfaces and one blue welcome band.
 - Orange is always an accent, never a background fill for a section or slide.
 - One accent per slide or section: one numeral, one call to action, or one highlighted bar or row in orange.
 - Text on blue = white or light navy. Text on cream = blue or dark text.
@@ -72,15 +72,20 @@ AI-generated. Read **Never look like AI** before you draw a single box.
 
 ## Apps
 
-- **Applies to.** Web apps and work tools, including internal tools, client apps, portals, dashboards inside an app and admin screens. Decks, documents, offers, marketing pages, LinkedIn and the website keep their cream and blue grounds.
-- **Reason.** Apps are work tools. Density, scanning and legibility come before brand expression.
-- **Ground.** Use white #ffffff for the app canvas and neutral near-white #fafafa for quiet panels, the sidebar and table headers. Cream is optional in apps and never used as the canvas.
-- **Text.** Use near-black #0a0a0a for text. Neutral grays are allowed for secondary text and hairlines. Every pairing must meet WCAG AA. Input borders need at least 3:1 contrast.
-- **Blue.** Blue #000075 is the primary UI colour. Use it for primary buttons, focus rings, selection and active navigation.
-- **Orange.** Use at most one orange #d5693a element per view, for the one item that needs attention or the one highlighted data point in a chart. Never use orange as a fill for a button bar, header or section, as body-size text on white (see known_issues, accent-contrast-on-cream), or as decoration.
-- **Typography.** Use Inter only, with Segoe UI, Calibri, Arial and sans-serif as fallbacks. Apps may use weights 400, 500 and 600, sentence case for titles and buttons, and a compact 13 px base. Uppercase bold headings from decks and documents are optional in apps. No italics.
-- **Triangles.** Every app uses the asymmetric top-right pair from the blue triangle asset files at 10 to 15% opacity, with 60% of each triangle visible. Use the pair only on sign-in, first-use empty states, onboarding, error pages and about screens. Never place it on screens that carry data, including lists, tables, dashboards, forms, detail pages and dialogs. All triangles.hard_rules apply.
-- **Unchanged.** Use the blue logo on light. The charts palette, iconography, voice and never_look_like_ai rules still apply.
+- **Applies to.** Web apps and work tools, including internal tools, client apps, portals, dashboards inside an app and admin screens. Decks, documents, offers, marketing pages, LinkedIn and the website follow the rest of this manifest.
+- **Reason.** Apps are work tools, so density, scanning and legibility decide how the content is drawn. The shell around the content carries the brand, so every app is recognisably Plainsight on every page without anything getting in the way of the data.
+- **Ground.** Cream #fcf8f3 is the app canvas. Everything that holds content is a white #ffffff surface on it: the sidebar, top bar, cards, tables, dialogs, popovers and inputs. Neutral near-white #fafafa is for quiet areas inside a white surface, such as a table header. The only blue ground is the welcome band.
+- **Shell.** A white sidebar, 248 px wide, with a hairline right edge on every page, data pages included. Top: the blue logo at 128 px with the app name under it in small blue uppercase. Middle: navigation with gray outline icons; the active item has a cream fill, a hairline outline and a blue icon and label. Foot: the blue triangle pair, then a hairline, then the user block, the language switch when the app has more than one language, and the sign-out button. While the sidebar is collapsed or hidden on a small screen, the top bar shows the blue logo at 96 px.
+- **Welcome band.** The start page (one per app) and the sign-in page open with a blue #000075 band: a white title, light navy #b0b0d0 lead text and the white triangle pair in the top-right corner. One short greeting line in orange is allowed as that view's one orange touch, from 16 px at weight 600 upward (4.70:1 on blue). Focus rings on the band are white. No band on list, detail, form, dashboard or settings pages.
+- **Start page.** The welcome band, then one strip of the most used tools, then white cards with grouped links as rows. Every tile or row is a real destination: the real tool logo or one outline icon, the name, one concrete line and the destination. An entry without a destination carries the outlined badge 'No link yet'.
+- **Text.** Near-black #0a0a0a for body text. Neutral grays #525252 and #6b6b6b are allowed for secondary text, and lighter grays for hairlines. Every pairing must meet WCAG AA on white and on cream. Input borders need at least 3:1 contrast.
+- **Blue.** Blue #000075 is the primary UI colour. Use it for headings (page, section, card and dialog titles and tile names), the primary button, links, selection, focus rings, the active navigation item and written attention statuses. Never use it for body text, and never as a fill outside the welcome band, the primary button and small selected or identity marks such as a checked box, the chosen language and the user's initials. Charts follow the charts section.
+- **Orange.** Use at most one orange #d5693a element per view, for the one item that needs attention, the one highlighted data point in a chart or the greeting on the welcome band. Never use orange as a fill for a button bar, header or section, as body-size text on white or cream (see known_issues, accent-contrast-on-cream), or as decoration.
+- **Typography.** Use Inter only, with Segoe UI, Calibri, Arial and sans-serif as fallbacks. Apps may use weights 400, 500 and 600 and sentence case for titles and buttons. Uppercase bold headings from decks and documents are optional in apps. No italics.
+- **Density.** Two scales, chosen per page. Work screens (tables, filter bars, forms, dashboards, record details, settings) are compact: 13 px base, 32 px rows, 30 px controls, 18 px page title. Reading screens (the start page, tile and overview pages, content pages, profile pages) are larger: 15 px base, 20 px section titles, 32 px page title, 40 px welcome title, 36 px controls. The shell is the same size on both.
+- **Triangles.** Every app carries the triangles on every page: the blue pair at the sidebar foot at 12% opacity. The welcome band carries the white pair top-right at 8%. First-use empty states, onboarding, error pages and about screens carry the blue pair top-right at 10 to 15%. Never place a pair inside a table, card, chart, form or dialog, and never use a triangle as an icon, bullet or status mark. Geometry is in triangles.placement.apps. All triangles.hard_rules apply.
+- **Logo.** Blue logo on the white sidebar. White logo only on the blue welcome band, where the page has no sidebar, such as sign-in. One logo per view.
+- **Unchanged.** The charts palette, iconography, voice and never_look_like_ai rules still apply.
 - **Detail.** The app UI skill at https://github.com/PlainsightPro/Plainsight-app-uiux has the full app standard for layout, components, states and the review checklist. If the two disagree, this manifest wins and the skill must be updated.
 
 ## Typography
@@ -174,6 +179,13 @@ Native size: 313 x 358 px.
   - front: The same triangle shifted 90 px left and 60 px down from the back one, so the two overlap.
 - chapter openers: Top-right pair as on the opening screen, or the bottom-left pair when the chapter title sits top-right. Same opacity. Never on a page that also holds a table or chart.
 
+**Apps.**
+
+- principle: The shell carries the pair, the content stays clean: one pair at the sidebar foot on every page, one on the welcome band, and one on first-use empty states, onboarding, error and about screens. The back triangle shows at least 60% of its height; the front one overlaps it. Both are cropped by the edges of the area they sit in.
+- sidebar foot: Blue at 12%, both 190 px wide, in the free space between the navigation and the user block, cropped by its left and bottom edges. Back: left -64 px, bottom -70 px. Front: left 28 px, bottom -118 px. When the window is too short for the free space, the pair is cropped from the top and never overlaps the navigation; with less than 96 px free it is left out. Also left out while the sidebar is collapsed to icons.
+- welcome band: White at 8%, both 300 px wide, cropped by the top and right edges. Back: top -128 px, right -78 px. Front: top -50 px, right 56 px. Under 640 px wide: 160 px wide, back top -64 px and right -50 px, front top -18 px and right 18 px.
+- other welcome moments: Blue at 10-15%, top-right pair, cropped by the frame of the empty state or by the page.
+
 **Presentations.** Title, section divider and closing slides carry a corner pair. Content slides may carry a subtle pair in a free corner, as long as it never touches text, a chart or a table.
 
 ## The logo
@@ -187,6 +199,7 @@ Native size: 313 x 358 px.
 - **Website.** Header 160x28 px. Blue on light, white on navy footer.
 - **Presentations.** Title and closing slides only, bottom-right, matched to slide background.
 - **Documents.** On the cover. A running header or footer may carry it small; never a second large logo inside the document.
+- **Apps.** Top of the white sidebar, blue version, 128 px wide, with the app name under it. White version only on the blue welcome band of a page without a sidebar, such as sign-in.
 
 ## Photos
 
@@ -500,8 +513,8 @@ Senior practitioners who respect the reader's time. Knowledge first, in clear hu
 
 ## Before you ship
 
-- [ ] Background is cream #fcf8f3 or blue #000075, never orange. Apps are the one exception and follow the apps section.
-- [ ] Apps use a white ground, blue as the primary UI colour, at most one orange touch per view and triangles on welcome screens only.
+- [ ] Background is cream #fcf8f3 or blue #000075, never orange.
+- [ ] Apps have a cream canvas with white surfaces, a white sidebar with the blue logo and the triangle pair at its foot on every page, blue headings, a blue welcome band on the start and sign-in pages only, and at most one orange touch per view.
 - [ ] Triangles placed from asset files, wireframe, rounded, in asymmetric corner pairs, 60% visible: on the cover or title slide, on chapter openers and on the closing page.
 - [ ] Orange used only as accent, once per slide or section.
 - [ ] Inter only, max 2 weights: headings bold, uppercase for section headings and labels, sentence case for action titles; body regular. Segoe UI or Calibri where Inter is not installed.
