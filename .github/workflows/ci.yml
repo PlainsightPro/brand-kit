@@ -60,7 +60,8 @@ jobs:
               "apps": (
                   "applies_to", "reason", "ground", "shell", "welcome_band",
                   "start_page", "text", "blue", "orange", "typography",
-                  "density", "triangles", "logo", "unchanged", "detail",
+                  "density", "triangles", "logo", "client_branded", "unchanged",
+                  "detail",
               ),
               "typography": ("headings", "body"),
               "logos": ("blue", "white", "placement"),

@@ -81,4 +81,4 @@ This kit is a static site — to change anything, edit the HTML directly. The sh
 
 ## Version
 
-Pages v1.0, manifest v1.5.0 (`brand.json` → `meta.version`) — maintained by the Plainsight team. Canonical reference: [plainsight.pro](https://www.plainsight.pro).
+Pages v1.0, manifest v1.7.1 (`brand.json` → `meta.version`), maintained by the Plainsight team. Canonical reference: [plainsight.pro](https://www.plainsight.pro).
