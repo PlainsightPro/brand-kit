@@ -58,8 +58,9 @@ jobs:
               "meta": ("version", "updated", "source_of_truth"),
               "colors": ("blue", "orange", "cream", "white", "rules"),
               "apps": (
-                  "applies_to", "reason", "ground", "text", "blue", "orange",
-                  "typography", "triangles", "unchanged", "detail",
+                  "applies_to", "reason", "ground", "shell", "welcome_band",
+                  "start_page", "text", "blue", "orange", "typography",
+                  "density", "triangles", "logo", "unchanged", "detail",
               ),
               "typography": ("headings", "body"),
               "logos": ("blue", "white", "placement"),
@@ -117,6 +118,13 @@ jobs:
           for key in ("principle", "opacity", "top_right_pair"):
               if key not in documents:
                   problems.append(f"missing key: triangles.placement.documents.{key}")
+
+          # Apps carry the pair in the shell. The app UI skill copies this
+          # geometry into its theme file.
+          apps = manifest.get("triangles", {}).get("placement", {}).get("apps", {})
+          for key in ("principle", "sidebar_foot", "welcome_band", "other_welcome_moments"):
+              if key not in apps:
+                  problems.append(f"missing key: triangles.placement.apps.{key}")
 
           # The chart palette is blue first; orange is the accent, never a series colour.
           charts = manifest.get("charts", {})

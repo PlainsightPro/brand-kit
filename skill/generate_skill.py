@@ -269,6 +269,13 @@ def render_triangle_placement(manifest: dict[str, Any]) -> str:
             else:
                 parts.append(f"- {key.replace('_', ' ')}: {value}")
         parts.append("")
+    apps = placement.get("apps")
+    if isinstance(apps, dict):
+        parts.append("**Apps.**")
+        parts.append("")
+        parts.extend(f"- {key.replace('_', ' ')}: {value}" for key, value in apps.items())
+        parts.append("")
+
     if presentations := placement.get("presentations"):
         parts.extend([f"**Presentations.** {presentations}", ""])
     return "\n".join(parts).rstrip()

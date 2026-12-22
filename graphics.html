@@ -106,8 +106,12 @@
           <tr><td><b>Website hero sections</b></td><td>Top-right only</td><td>Orange (client) or navy (technical)</td><td>1 triangle max</td></tr>
           <tr><td><b>Presentations</b></td><td>Title, section dividers and closing slide; a subtle pair on content slides only in a free corner</td><td>Navy or white depending on slide bg</td><td>Never touching text, a chart or a table</td></tr>
           <tr><td><b>Proposals and documents</b></td><td>Cover, every chapter opener and the closing page</td><td>Navy at 10-15% on cream, white at 5-10% on navy</td><td>Top-right pair; pages with tables and charts stay clean</td></tr>
+          <tr><td><b>Web apps: sidebar foot</b></td><td>Bottom-left, above the user block, on every page with a sidebar</td><td>Navy at 12% on white</td><td>190 px wide, at most a third of the page. Left out while the sidebar is collapsed to icons or has less than 131 px free; never inside tables, cards, charts, forms or dialogs</td></tr>
+          <tr><td><b>Web apps: welcome band</b></td><td>Top-right, on the start page and sign-in</td><td>White at 8% on navy</td><td>300 px wide, at most a third of the band</td></tr>
+          <tr><td><b>Web apps: empty, onboarding, error and about screens</b></td><td>Top-right</td><td>Navy at 10-15%</td><td>150 px wide, at most a third of the frame; cropped by the frame</td></tr>
         </tbody>
       </table>
+      <p style="font-size: 14px; color: var(--ps-blue-55); max-width: 720px;">Exact offsets for the three web app placements are in <code>brand.json</code>, under <code>triangles.placement.apps</code>.</p>
 
       <h3 style="margin: 24px 0 12px; font-size: 18px;">LinkedIn slide geometry</h3>
       <p style="font-size: 14px; color: var(--ps-blue-55); max-width: 720px;">Triangles appear in pairs at each corner, asymmetrically nested (two same-sized triangles offset from each other). Each triangle is scaled 1.1&times; from native (344 &times; 394 px effective). 60% of each triangle is visible; 40% bleeds off the canvas edge.</p>
